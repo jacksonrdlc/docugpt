@@ -1,0 +1,26 @@
+{
+  "name": "docugpt",
+  "version": "1.0.0",
+  "description": "Contract review application with AI-powered clause analysis",
+  "main": "index.js",
+  "scripts": {
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "build:server": "cd server && npm run build",
+    "build:client": "cd client && npm run build",
+    "build": "npm run build:server && npm run build:client",
+    "start": "cd server && npm start"
+  },
+  "keywords": [
+    "contract",
+    "ai",
+    "document-review"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "pdfkit": "^0.17.2"
+  }
+}
